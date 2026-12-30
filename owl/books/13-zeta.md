@@ -16,14 +16,15 @@ You already have every part. Here is book 12's sum with a name:
 
 At $s=2$ it is about 1.645. At $s=1$ it is the snail, and has no total.
 
-**Let $s$ turn.** Put $s=a+ti$. Then $n^{-s}$ is an arrow: $n^{-a}$ long, turned clockwise by $t\ln n$. The sum lays arrows tip to tail. If $a>1$ they shrink fast enough and the walk arrives somewhere. If not, it never does.
+**Let $s$ turn.** Put $s=a+ti$. Then $n^{-s}$ is an arrow: $n^{-a}$ long, turned clockwise by $t \times \ln(n)$. The sum lays arrows tip to tail. If $a>1$ they shrink fast enough and the walk arrives somewhere. If not, it never does.
 
 ```math
-W_N = \sum_{n=1}^{N} n^{-a}\,\bigl(\cos(t\ln n),\ -\sin(t\ln n)\bigr)
+W_N = \sum_{n=1}^{N} n^{-a}\,\bigl(\cos(t\,\ln(n)),\ -\sin(t\,\ln(n))\bigr)
 ```
 
 ```sel
-walk(a, t, N) = +[n: 1..N] n^(-a) * [cos(t * log(n)), -sin(t * log(n))]
+walk(a, t, N) = +[n: 1..N]
+    n^(-a) * [cos(t * log(n)), -sin(t * log(n))]
 ```
 
 **Now stretch it.** Book 4 had $1+x+x^2+\cdots=\frac{1}{1-x}$. At $x=2$ the left side is 1, 3, 7, 15… and has no total. The right side is happily −1. The formula goes on where the sum stops. Zeta has such a formula too, and only one that stays smooth. It works everywhere except $s=1$. To the right of 0, you can get it by flipping every second sign:

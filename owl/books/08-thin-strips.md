@@ -27,14 +27,14 @@ Now widen the shape by one thin strip. The area grows by height times width. So 
 One area matters for zeta. Under the curve $1/t$, the piece from 1 to 2 has the same area as the piece from 2 to 4: twice as wide, half as tall. So doubling always adds the same amount. The area turns multiplying into adding, and it has a name, the logarithm:
 
 ```math
-\ln n = \int_1^n \frac{1}{t}\,dt, \qquad \ln(ab) = \ln a + \ln b
+\ln(n) = \int_1^n \frac{1}{t}\,dt, \qquad \ln(ab) = \ln(a) + \ln(b)
 ```
 
 ```sel
 ln(n) = int[t: 1..n] 1 / t
 ```
 
-$\ln 2$ is about 0.693, so $\ln 4$ is about 1.386, exactly twice that. And book 5's snail, at $1+\frac12+\dots+\frac1n$, is this same area done in fat strips. That is why it climbs forever, and so slowly.
+$\ln(2)$ is about 0.693, so $\ln(4)$ is about 1.386, exactly twice that. And book 5's snail, at $1+\frac12+\dots+\frac1n$, is this same area done in fat strips. That is why it climbs forever, and so slowly.
 
 ## the common wrong idea
 

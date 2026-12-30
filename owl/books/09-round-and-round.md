@@ -42,14 +42,14 @@ The bracket depends only on the step, not on where you stand. So everywhere on a
 
 The object is one big wheel with one lamp.
 
-1. The wheel turns, and the lamp goes round. *Toy: turn it by hand.*
-2. Go and look from the side. Now the lamp only goes up and down. *Toy: swing the view from front to edge-on.*
-3. Draw the height as it turns. A wave! *Toy: turn the wheel, and the wave draws itself.*
-4. Halfway up is not halfway round to the top. *Toy: guess where the lamp is at half height, then check: 30°.*
-5. How far does the lamp travel in one turn? A bit over six metres. *Toy: unroll the rim along the ground.*
-6. Faster wheel, tighter wave. Bigger wheel, taller wave. *Toy: change one, then the other.*
-7. The higher the lamp, the harder the wave bends back. *Toy: slide three dots along it. The gap to the neighbours' average grows with height.*
-8. The wheel slows, and the lamp stops at the bottom. *Toy: let it go round one last time.*
+1. The wheel turns, and the lamp goes round. *Toy:* turn it by hand.
+2. Go and look from the side. Now the lamp only goes up and down. *Toy:* swing the view from front to edge-on.
+3. Draw the height as it turns. A wave! *Toy:* turn the wheel, and the wave draws itself.
+4. Halfway up is not halfway round to the top. *Toy:* guess where the lamp is at half height, then check: 30°.
+5. How far does the lamp travel in one turn? A bit over six metres. *Toy:* unroll the rim along the ground.
+6. Faster wheel, tighter wave. Bigger wheel, taller wave. *Toy:* change one, then the other.
+7. The higher the lamp, the harder the wave bends back. *Toy:* slide three dots along it. The gap to the neighbours' average grows with height.
+8. The wheel slows, and the lamp stops at the bottom. *Toy:* let it go round one last time.
 
 ## what must be true
 

@@ -50,14 +50,14 @@ Read $e^{ia}$ as "turn by $a$". The notation fits, because $e^{ia}e^{ib}=e^{i(a+
 
 The object is one arrow, pinned at the middle of a page.
 
-1. An arrow along the line. Times 2 makes it longer. *Toy: stretch it.*
-2. Times −1 swings it right round. *Toy: do it twice, and it is home.*
-3. What move, done twice, is a half turn? *Toy: guess an angle, do it twice, and see.*
-4. A quarter turn. We call it $i$. *Toy: press $i$ four times. Up, back, down, home.*
-5. Now every spot on the page is a number. *Toy: drag the arrow's tip, and read along and up.*
-6. Multiply two arrows: lengths multiply, turns add. *Toy: choose two arrows. Guess the third.*
-7. Keep the length at 1, and multiplying only turns. *Toy: the arrow goes round, and book 9's wave appears beside it.*
-8. Multiply by a turn that shrinks, and the arrow spirals in to sleep. *Toy: press again and again.*
+1. An arrow along the line. Times 2 makes it longer. *Toy:* stretch it.
+2. Times −1 swings it right round. *Toy:* do it twice, and it is home.
+3. What move, done twice, is a half turn? *Toy:* guess an angle, do it twice, and see.
+4. A quarter turn. We call it $i$. *Toy:* press $i$ four times. Up, back, down, home.
+5. Now every spot on the page is a number. *Toy:* drag the arrow's tip, and read along and up.
+6. Multiply two arrows: lengths multiply, turns add. *Toy:* choose two arrows. Guess the third.
+7. Keep the length at 1, and multiplying only turns. *Toy:* the arrow goes round, and book 9's wave appears beside it.
+8. Multiply by a turn that shrinks, and the arrow spirals in to sleep. *Toy:* press again and again.
 
 ## what must be true
 

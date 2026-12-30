@@ -36,20 +36,20 @@ walk(a, t, N) = +[n: 1..N] n^(-a) * [cos(t * log(n)), -sin(t * log(n))]
 
 ## the common wrong idea
 
-"$1+2+3+\cdots=-\frac1{12}$." That sum has no total: it goes 1, 3, 6, 10… What is true is that the stretched zeta, at $s=-1$, has the value $-\frac1{12}$. Writing the sum there is like saying $1+2+4+\cdots=-1$. The number is real and useful. The plain "equals" is not.
+"All the whole numbers add up to $-\frac1{12}$." That sum, $1+2+3+\cdots$, has no total: it goes 1, 3, 6, 10… What is true is that the stretched zeta, at $s=-1$, has the value $-\frac1{12}$. Writing the sum there is like saying $1+2+4+\cdots=-1$. The number is real and useful. The plain "equals" is not.
 
 ## the pages
 
 The object is one walk of arrows, across snow at night.
 
-1. Steps of 1, a quarter, a ninth. *Toy: walk $s=2$. You stop near 1.645.*
-2. Slide $s$ down to 1. The walk never stops. *Toy: find the edge.*
-3. Let each step turn. *Toy: raise $t$, and the walk curls.*
-4. A formula can go on where a sum stops. *Toy: $\frac1{1-x}$ beside its sum. Slide $x$ past 1.*
-5. Flip every second step, and walk past the edge. *Toy: slide $a$ below 1, and still arrive.*
-6. Stay on $a=\frac12$ and raise $t$. At 14.13, you come home to 0. *Toy: hunt for the next one.*
-7. Each zero is a wave. Add them up, and steps appear at the primes. *Toy: add waves one at a time.*
-8. Are all of them on the line? What we know, and the date. *Toy: look out along the line.*
+1. Steps of 1, a quarter, a ninth. *Toy:* walk $s=2$. You stop near 1.645.
+2. Slide $s$ down to 1. The walk never stops. *Toy:* find the edge.
+3. Let each step turn. *Toy:* raise $t$, and the walk curls.
+4. A formula can go on where a sum stops. *Toy:* $\frac1{1-x}$ beside its sum. Slide $x$ past 1.
+5. Flip every second step, and walk past the edge. *Toy:* slide $a$ below 1, and still arrive.
+6. Stay on $a=\frac12$ and raise $t$. At 14.13, you come home to 0. *Toy:* hunt for the next one.
+7. Each zero is a wave. Add them up, and steps appear at the primes. *Toy:* add waves one at a time.
+8. Are all of them on the line? What we know, and the date. *Toy:* look out along the line.
 
 ## what must be true
 

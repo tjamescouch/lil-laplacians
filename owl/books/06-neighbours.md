@@ -44,14 +44,14 @@ It is named after Pierre-Simon Laplace, who used it to study gravity and the pla
 
 The object is one long blanket, held up by a row of lils.
 
-1. A row of lils, one sticking up. *Toy: lift any lil.*
-2. She looks left and right. Where is the middle of those two? *Toy: a dotted line joins her neighbours, with a dot halfway.*
-3. Too high, too low, or just right? *Toy: drag her to the dot. The gap shrinks to nothing.*
-4. A straight slope: everyone is just right. *Toy: tilt the blanket. Every gap stays zero.*
-5. Everyone moves a bit towards their dot, all at once. *Toy: guess the new shape, then press step.*
-6. One tall bump spreads out and sinks. *Toy: step again and again.*
-7. On a big square blanket you have four neighbours. *Toy: poke it, and watch the ripple smooth away.*
-8. The blanket is smooth and everyone is asleep under it. *Toy: make one last bump.*
+1. A row of lils, one sticking up. *Toy:* lift any lil.
+2. She looks left and right. Where is the middle of those two? *Toy:* a dotted line joins her neighbours, with a dot halfway.
+3. Too high, too low, or just right? *Toy:* drag her to the dot. The gap shrinks to nothing.
+4. A straight slope: everyone is just right. *Toy:* tilt the blanket. Every gap stays zero.
+5. Everyone moves a bit towards their dot, all at once. *Toy:* guess the new shape, then press step.
+6. One tall bump spreads out and sinks. *Toy:* step again and again.
+7. On a big square blanket you have four neighbours. *Toy:* poke it, and watch the ripple smooth away.
+8. The blanket is smooth and everyone is asleep under it. *Toy:* make one last bump.
 
 ## what must be true
 

@@ -37,14 +37,14 @@ Nobody needs to have been holding 3 to begin with, and here nobody was. Keep thi
 
 ## the pages
 
-1. Two lils and two berries. One for you, one for me. *Toy: drag a berry to each lil.*
-2. Four berries arrive. Round we go, and round again. *Toy: deal four berries. Each lil's pile grows.*
-3. One lil has three, one has one. Is that the same? *Toy: move one berry to make it fair.*
-4. A third lil sits down, with six berries. *Toy: deal six among three.*
-5. Seven berries. One is left over, and nobody did anything wrong. *Toy: deal seven. The last one stays in the bowl.*
-6. The leftover berry goes to a passing bird. *Toy: give it away, and the piles match.*
-7. Three towers of 1, 2 and 6 blocks. *Toy: move blocks until the towers are level, at 3.*
-8. Everyone has the same. Goodnight. *Toy: tap each lil to sleep.*
+1. Two lils and two berries. One for you, one for me. *Toy:* drag a berry to each lil.
+2. Four berries arrive. Round we go, and round again. *Toy:* deal four berries. Each lil's pile grows.
+3. One lil has three, one has one. Is that the same? *Toy:* move one berry to make it fair.
+4. A third lil sits down, with six berries. *Toy:* deal six among three.
+5. Seven berries. One is left over, and nobody did anything wrong. *Toy:* deal seven. The last one stays in the bowl.
+6. The leftover berry goes to a passing bird. *Toy:* give it away, and the piles match.
+7. Three towers of 1, 2 and 6 blocks. *Toy:* move blocks until the towers are level, at 3.
+8. Everyone has the same. Goodnight. *Toy:* tap each lil to sleep.
 
 ## what must be true
 

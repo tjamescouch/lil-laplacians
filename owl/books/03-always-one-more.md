@@ -40,14 +40,14 @@ Notice what the argument does not do. It never lists all the primes. It takes an
 
 The object is a staircase, going up into cloud.
 
-1. A lil on the first stair. One. *Toy: climb a stair, and the number grows by one.*
-2. Ten stairs. Is that the top? *Toy: tap, and there is one more.*
-3. You choose the biggest number you know. *Toy: pick a number up to 999. The next stair appears.*
-4. There is no top. That is what forever means. *Toy: hold to climb. The count keeps going.*
-5. Some stairs are prime, and glow. They get further apart, mostly. *Toy: climb to 30 and watch them light.*
-6. A lil has a bag with 2, 3 and 5. "That's all of them!" *Toy: multiply them, add one, land on 31.*
-7. 31 glows, and was not in the bag. *Toy: try 2, 3 and 5 on it. One is always left over.*
-8. The staircase goes on, and the lil goes to bed. *Toy: turn down the lamp. The stairs are still there.*
+1. A lil on the first stair. One. *Toy:* climb a stair, and the number grows by one.
+2. Ten stairs. Is that the top? *Toy:* tap, and there is one more.
+3. You choose the biggest number you know. *Toy:* pick a number up to 999. The next stair appears.
+4. There is no top. That is what forever means. *Toy:* hold to climb. The count keeps going.
+5. Some stairs are prime, and glow. They get further apart, mostly. *Toy:* climb to 30 and watch them light.
+6. A lil has a bag with 2, 3 and 5. "That's all of them!" *Toy:* multiply them, add one, land on 31.
+7. 31 glows, and was not in the bag. *Toy:* try 2, 3 and 5 on it. One is always left over.
+8. The staircase goes on, and the lil goes to bed. *Toy:* turn down the lamp. The stairs are still there.
 
 ## what must be true
 

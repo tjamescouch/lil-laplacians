@@ -45,14 +45,14 @@ Last, a gift. Let $s$ slide down to 1. The left side becomes book 5's snail and 
 
 The object is one machine, with a dial for each prime.
 
-1. One dial, for 2. It makes 1, 2, 4, 8. *Toy: turn it.*
-2. Add a dial for 3. Now it makes 6 and 12 too. *Toy: set both dials, and read what comes out.*
-3. Make 12. Is there another way? *Toy: search every setting. There is only one.*
-4. It can't make 5. What does it need? *Toy: add a dial for 5, then for 7, and see which numbers up to 10 light.*
-5. Swap each number for one over it, squared. Add up the whole row. *Toy: 1, a quarter, a ninth. The total grows.*
-6. Now multiply, one total per prime dial. *Toy: add primes. The two totals close in on each other.*
-7. Take off the squares, and the row climbs forever. Could a few dials keep up? *Toy: add dials. Any fixed set gets passed.*
-8. So there is always another dial. The machine hums, and the lils sleep. *Toy: add one more.*
+1. One dial, for 2. It makes 1, 2, 4, 8. *Toy:* turn it.
+2. Add a dial for 3. Now it makes 6 and 12 too. *Toy:* set both dials, and read what comes out.
+3. Make 12. Is there another way? *Toy:* search every setting. There is only one.
+4. It can't make 5. What does it need? *Toy:* add a dial for 5, then for 7, and see which numbers up to 10 light.
+5. Swap each number for one over it, squared. Add up the whole row. *Toy:* 1, a quarter, a ninth. The total grows.
+6. Now multiply, one total per prime dial. *Toy:* add primes. The two totals close in on each other.
+7. Take off the squares, and the row climbs forever. Could a few dials keep up? *Toy:* add dials. Any fixed set gets passed.
+8. So there is always another dial. The machine hums, and the lils sleep. *Toy:* add one more.
 
 ## what must be true
 

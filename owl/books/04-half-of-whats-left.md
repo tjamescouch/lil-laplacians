@@ -44,14 +44,14 @@ Check it with $x = \frac12$: the right side is 2, and the left is our cookie plu
 
 The object is one round cookie, as in babys-first-tensors' plan for infinities.
 
-1. One cookie, one plate. *Toy: snap it in half and give half away.*
-2. Half is left. Snap that. *Toy: a quarter goes on the plate.*
-3. And again. *Toy: an eighth. The plate shows seven eighths.*
-4. What is missing is the same size as the last piece. *Toy: lay the last piece over the gap. It fits.*
-5. Will the plate ever spill over? *Toy: guess, then keep snapping.*
-6. Pick a tiny crumb. Can we get closer than that? *Toy: choose a crumb, and count the snaps until the gap is smaller.*
-7. Now give away a third of what is left, each time. *Toy: a slower road to the same full plate.*
-8. Endless pieces, one cookie, and bed. *Toy: zoom in on the last gap. There is always a next piece.*
+1. One cookie, one plate. *Toy:* snap it in half and give half away.
+2. Half is left. Snap that. *Toy:* a quarter goes on the plate.
+3. And again. *Toy:* an eighth. The plate shows seven eighths.
+4. What is missing is the same size as the last piece. *Toy:* lay the last piece over the gap. It fits.
+5. Will the plate ever spill over? *Toy:* guess, then keep snapping.
+6. Pick a tiny crumb. Can we get closer than that? *Toy:* choose a crumb, and count the snaps until the gap is smaller.
+7. Now give away a third of what is left, each time. *Toy:* a slower road to the same full plate.
+8. Endless pieces, one cookie, and bed. *Toy:* zoom in on the last gap. There is always a next piece.
 
 ## what must be true
 

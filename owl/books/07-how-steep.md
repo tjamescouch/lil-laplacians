@@ -35,20 +35,20 @@ You also get book 6 again. Take the slope just ahead minus the slope just behind
 
 ## the common wrong idea
 
-"High up means steep." The very top of a smooth hill has slope 0: a marble placed there exactly would sit still. Height is where you are. Slope is what happens if you take a step. The grown-up version is "it's just $0/0$", but we never put $d=0$ in.
+"High up means steep." The very top of a smooth hill has slope 0: a marble placed there exactly would sit still. Height is where you are. Slope is what happens if you take a step. The grown-up version is that the slope is just $0/0$, but we never put $d=0$ in.
 
 ## the pages
 
 The object is one hill, and a plank that lies on it.
 
-1. A straight ramp. Up one for every one along. *Toy: tilt it, and read up and along.*
-2. A curved hill. Which bit is steepest? *Toy: guess, then walk a lil along it.*
-3. Lay a plank between two spots. *Toy: drag both ends.*
-4. Slide the far end closer. *Toy: the steepness goes 7, then 6.1, then 6.01.*
-5. Look through a magnifying glass. The hill looks straight! *Toy: zoom in at any point.*
-6. At the very top, the plank lies flat. *Toy: walk over the top. Uphill, flat, downhill.*
-7. Draw the steepness as its own line, under the hill. *Toy: walk, and the second line draws itself.*
-8. A marble rolls down and stops where it is flat. *Toy: let it go, then bedtime.*
+1. A straight ramp. Up one for every one along. *Toy:* tilt it, and read up and along.
+2. A curved hill. Which bit is steepest? *Toy:* guess, then walk a lil along it.
+3. Lay a plank between two spots. *Toy:* drag both ends.
+4. Slide the far end closer. *Toy:* the steepness goes 7, then 6.1, then 6.01.
+5. Look through a magnifying glass. The hill looks straight! *Toy:* zoom in at any point.
+6. At the very top, the plank lies flat. *Toy:* walk over the top. Uphill, flat, downhill.
+7. Draw the steepness as its own line, under the hill. *Toy:* walk, and the second line draws itself.
+8. A marble rolls down and stops where it is flat. *Toy:* let it go, then bedtime.
 
 ## what must be true
 

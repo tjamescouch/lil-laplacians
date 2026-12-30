@@ -46,14 +46,14 @@ For 100 cones that is 0.05, so expect 50 or so, give or take 5. For 10,000 it is
 
 The object is one pine tree, as in babys-first-tensors' plan for probabilities.
 
-1. One cone, one branch. Left or right? *Toy: guess, then drop it.*
-2. Try ten. Did you get exactly five? *Toy: drop ten, a few times over.*
-3. Two branches, four paths. *Toy: trace all four with a finger.*
-4. The middle has two ways in. *Toy: light up every path to one spot.*
-5. Four branches, sixteen paths: 1, 4, 6, 4, 1. *Toy: guess the shape, then drop a hundred.*
-6. A thousand cones. Shake again, and there is the same hill. *Toy: shake twice, and lay one hill over the other.*
-7. Five lefts in a row. What next? *Toy: bet, many times, only after five lefts. It is still half and half.*
-8. The last cone falls in the dark. Nobody knows where. *Toy: drop it.*
+1. One cone, one branch. Left or right? *Toy:* guess, then drop it.
+2. Try ten. Did you get exactly five? *Toy:* drop ten, a few times over.
+3. Two branches, four paths. *Toy:* trace all four with a finger.
+4. The middle has two ways in. *Toy:* light up every path to one spot.
+5. Four branches, sixteen paths: 1, 4, 6, 4, 1. *Toy:* guess the shape, then drop a hundred.
+6. A thousand cones. Shake again, and there is the same hill. *Toy:* shake twice, and lay one hill over the other.
+7. Five lefts in a row. What next? *Toy:* bet, many times, only after five lefts. It is still half and half.
+8. The last cone falls in the dark. Nobody knows where. *Toy:* drop it.
 
 ## what must be true
 

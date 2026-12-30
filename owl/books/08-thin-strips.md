@@ -44,14 +44,14 @@ $\ln 2$ is about 0.693, so $\ln 4$ is about 1.386, exactly twice that. And book 
 
 The object is one garden bed with a sloping edge, covered with planks.
 
-1. A square bed is easy. Count the squares. *Toy: lay square tiles.*
-2. This bed has a slanting edge. Squares stick out. *Toy: try to tile it.*
-3. Use planks that stay inside. Too small! *Toy: four planks make 6.*
-4. Use planks that poke out. Too big! *Toy: four planks make 10.*
-5. Thinner planks. The answer is caught in between. *Toy: slide from 4 planks to 64 and watch the gap close.*
-6. Now a curved edge. The same trick works. *Toy: draw an edge, then trap its area.*
-7. A sinking curve: from 1 to 2, and from 2 to 4, hold the same. *Toy: stretch one piece double and squash it to half. It fits the other.*
-8. The bed is planted, and the lils sleep beside it. *Toy: water it, strip by strip.*
+1. A square bed is easy. Count the squares. *Toy:* lay square tiles.
+2. This bed has a slanting edge. Squares stick out. *Toy:* try to tile it.
+3. Use planks that stay inside. Too small! *Toy:* four planks make 6.
+4. Use planks that poke out. Too big! *Toy:* four planks make 10.
+5. Thinner planks. The answer is caught in between. *Toy:* slide from 4 planks to 64 and watch the gap close.
+6. Now a curved edge. The same trick works. *Toy:* draw an edge, then trap its area.
+7. A sinking curve: from 1 to 2, and from 2 to 4, hold the same. *Toy:* stretch one piece double and squash it to half. It fits the other.
+8. The bed is planted, and the lils sleep beside it. *Toy:* water it, strip by strip.
 
 ## what must be true
 

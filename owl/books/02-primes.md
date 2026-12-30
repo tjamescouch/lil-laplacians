@@ -35,14 +35,14 @@ You also need not try every row. If 7 made a box, its shorter side would be at m
 
 The object is a pile of acorns, as in babys-first-tensors' draft on primes.
 
-1. Six acorns in a heap. *Toy: slide them into two rows. A box!*
-2. Seven. One pokes out. *Toy: try two rows, then three. Something is always left over.*
-3. Seven makes one long line. We call it prime. *Toy: make the line.*
-4. Eight makes a box, and turned on its side it is the same box. *Toy: turn it.*
-5. Nine is odd, and still a box. *Toy: three rows of three.*
-6. Eleven. Try everything! *Toy: two, three, four rows. No box.*
-7. Twelve breaks into boxes two ways, and ends as 2, 2 and 3 both times. *Toy: pick which way to break it.*
-8. The acorns are put to bed, primes in long beds. *Toy: sort 2 to 12 into box beds and line beds.*
+1. Six acorns in a heap. *Toy:* slide them into two rows. A box!
+2. Seven. One pokes out. *Toy:* try two rows, then three. Something is always left over.
+3. Seven makes one long line. We call it prime. *Toy:* make the line.
+4. Eight makes a box, and turned on its side it is the same box. *Toy:* turn it.
+5. Nine is odd, and still a box. *Toy:* three rows of three.
+6. Eleven. Try everything! *Toy:* two, three, four rows. No box.
+7. Twelve breaks into boxes two ways, and ends as 2, 2 and 3 both times. *Toy:* pick which way to break it.
+8. The acorns are put to bed, primes in long beds. *Toy:* sort 2 to 12 into box beds and line beds.
 
 ## what must be true
 

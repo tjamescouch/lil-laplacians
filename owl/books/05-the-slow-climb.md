@@ -48,14 +48,14 @@ This one does settle, below 2, however long you go on. So steps that shrink to n
 
 The object is one beanstalk and the snail on it.
 
-1. The snail climbs one whole metre. *Toy: take step one.*
-2. Then a half, a third, a quarter. *Toy: three more steps. It is just past 2.*
-3. Each step is smaller. Will the snail stop? *Toy: guess a height it will never pass.*
-4. Two small steps together beat a half. *Toy: lay a third and a quarter beside a half.*
-5. Then four together, then eight. *Toy: gather the next group. It is always over a half.*
-6. So your guess gets passed. *Toy: run the steps until the snail passes the guess, and see how many it took.*
-7. A second snail's steps are the squares: 1, a quarter, a ninth. *Toy: run both. The second never reaches 2.*
-8. One snail sleeps on a leaf. The other is still, slowly, climbing. *Toy: look up.*
+1. The snail climbs one whole metre. *Toy:* take step one.
+2. Then a half, a third, a quarter. *Toy:* three more steps. It is just past 2.
+3. Each step is smaller. Will the snail stop? *Toy:* guess a height it will never pass.
+4. Two small steps together beat a half. *Toy:* lay a third and a quarter beside a half.
+5. Then four together, then eight. *Toy:* gather the next group. It is always over a half.
+6. So your guess gets passed. *Toy:* run the steps until the snail passes the guess, and see how many it took.
+7. A second snail's steps are the squares: 1, a quarter, a ninth. *Toy:* run both. The second never reaches 2.
+8. One snail sleeps on a leaf. The other is still, slowly, climbing. *Toy:* look up.
 
 ## what must be true
 

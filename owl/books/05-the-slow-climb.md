@@ -23,7 +23,7 @@ $H_N$ is the snail's height after $N$ steps. After 4 steps it is $\frac{25}{12}$
 Group the steps:
 
 ```math
-1 + \frac12 + \underbrace{\frac13 + \frac14}_{\text{over } \frac12} + \underbrace{\frac15 + \frac16 + \frac17 + \frac18}_{\text{over } \frac12} + \cdots
+1 + \frac12 + \left(\frac13 + \frac14\right) + \left(\frac15 + \frac16 + \frac17 + \frac18\right) + \cdots
 ```
 
 $\frac13+\frac14$ beats $\frac14+\frac14=\frac12$. The next four each beat or match $\frac18$, so they beat $\frac12$ too. The next eight do it again. Every group takes twice as many steps, but **every group climbs at least another half metre**, and there is always another group. So the snail passes any height. It is slow, though: passing 10 metres takes 12,367 steps.

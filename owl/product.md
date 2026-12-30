@@ -37,9 +37,11 @@ in reading order. a book uses only ideas from books above it, and shows again, i
 
 see [constraints.md](constraints.md): length, pictures, access, truth
 
-## open questions
+## decided in review
 
-- babys-first-tensors has a draft called baby's first primes. [unclear: does that draft move here as book 2, or does book 2 start again?]
-- its list of planned books also has infinities, probabilities and harmonics, whose ideas are used here in books 4, 10 and 9. [unclear: are those three dropped there, now that they live here?]
-- the ages are a proposal. [unclear: do they suit the author? only their rising order is settled]
-- the books share a cast, the lils: small round creatures who sit in a row, so each has a neighbour on either side. [unclear: does the author want them, or the fox from babys-first-tensors?]
+the author may change any of these on reading.
+
+- the draft called baby's first primes, in babys-first-tensors, moves here as book 2 once the author has read [the book 2 file](books/02-primes.md), and is changed to fit it. [not-implemented: waiting for the author to read it]
+- infinities, probabilities and harmonics leave the babys-first-tensors plan, since books 4, 10 and 9 here use their ideas. [not-implemented: that plan still lists them, and changes later]
+- the ages stay as listed above.
+- the cast is the lils: small round creatures who sit in a row, so each has a neighbour on either side.

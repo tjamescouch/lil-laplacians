@@ -24,7 +24,7 @@ exposes:
 - `#<book>/page-<n>` - one spread, such as `#zeta/page-1`. the short names are `shares`, `primes`, `more`, `half`, `climb`, `neighbours`, `steep`, `strips`, `round`, `maybe`, `turn`, `machine`, `zeta`
 
 depends on:
-- the reader proposed in babys-first-tensors [pull request 4](https://github.com/tjamescouch/babys-first-tensors/pull/4), as its starting point. [unclear: copy it here once, or share one copy between the two repositories?]
+- nothing in babys-first-tensors. the reader starts as a copy of the one in its [pull request 4](https://github.com/tjamescouch/babys-first-tensors/pull/4), so neither repository can break the other. (decided in review)
 
 ## invariants
 

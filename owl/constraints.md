@@ -16,7 +16,7 @@ rules every book in the series follows. [not-implemented: no book exists yet]
 | 7 to 8 | 70 | do steps in order |
 | 9 to 15 | 90 | guess, try, change one thing, try again |
 
-- books up to age 11 rhyme. [unclear: should the books for 12 and over rhyme too?]
+- books up to age 11 rhyme. books for 12 and over do not. (decided in review)
 - a symbol appears in the child's words only after a picture has shown what it does. before that it stays on the grown-ups' card.
 - an older book gets a harder idea, never more pages.
 
@@ -50,4 +50,4 @@ rules every book in the series follows. [not-implemented: no book exists yet]
 
 ## done
 
-- a book is finished when its tests pass, the author has read it, and children near its age have tried it. [unclear: how many children, and what are they asked?]
+- a book is finished when its tests pass, the author has read it, and children near its age have tried it. [not-implemented: no child has tried one, and how many try it and what they are asked is still to be set]

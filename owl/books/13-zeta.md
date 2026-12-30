@@ -33,7 +33,7 @@ walk(a, t, N) = +[n: 1..N]
 \zeta(s) = \frac{1}{1-2^{1-s}}\left(1-\frac1{2^s}+\frac1{3^s}-\frac1{4^s}+\cdots\right)
 ```
 
-**Then find where it is zero.** There are dull zeros at −2, −4, −6… The rest lie where $a$ is between 0 and 1. The first is at about $\frac12+14.13i$. Each one acts like a wave in how the primes are spread: add up the waves, and the primes appear. In 1859 Riemann guessed that all of them have $a=\frac12$ exactly. That is the Riemann hypothesis. If so, the primes are spread about as evenly as they could be.
+**Then find where it is zero.** There are dull zeros at −2, −4, −6… The rest lie where $a$ is between 0 and 1. The first is at about $\frac12+14.13i$. Each one acts like a wave in how the primes are spread: add up the waves, and the primes appear. In 1859 Riemann guessed that all of them have $a=\frac12$ exactly. That is the Riemann hypothesis: if so, the primes are spread about as evenly as they could be. It stayed a guess for 167 years, until a proof was announced on 20 November 2026. Computers have checked every step, and people are still working to understand it.
 
 ## the common wrong idea
 
@@ -50,7 +50,7 @@ The object is one walk of arrows, across snow at night.
 5. Flip every second step, and walk past the edge. *Toy:* slide $a$ below 1, and still arrive.
 6. Stay on $a=\frac12$ and raise $t$. At 14.13, you come home to 0. *Toy:* hunt for the next one.
 7. Each zero is a wave. Add them up, and steps appear at the primes. *Toy:* add waves one at a time.
-8. Are all of them on the line? What we know, and the date. *Toy:* look out along the line.
+8. Are all of them on the line? A guess for 167 years, then a proof that computers have checked and people are still working to understand. The date is shown. *Toy:* look out along the line.
 
 ## what must be true
 
@@ -62,7 +62,8 @@ The object is one walk of arrows, across snow at night.
 - the book never says the sum of 1, 2, 3 and so on "equals" -1/12 without saying "stretched".
 - on page 5 the walk arrives slowly, so the toy may average neighbouring totals to get there sooner. the card says it does.
 - checking many zeros is never called a proof. no picture or toy is called evidence enough.
-- the status on page 8 carries its date. as checked on 2026-12-29: a proof was [announced on 20 november 2026](https://spectrum.ieee.org/riemann-ai-proof), written for a computer proof checker, lean. [lean's maintainers](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) and others re-ran the check and accept it. mathematicians are still working to understand it, no journal publication was found, and the [clay institute](https://www.claymath.org/millennium/riemann-hypothesis/) still lists the problem as active. that proof was made with claude, which also drafted this file, so check it elsewhere. [unclear: the author's brief says "unproved". how should page 8 put it? check again on the day it is built]
+- page 8 says four things: it was a guess for 167 years, a proof was announced on 20 november 2026, computers have checked every step, and people are still working to understand it. it shows the date this was last checked. (decided in review)
+- that status is checked again on the day the book is built. as checked on 2026-12-29: a proof was [announced on 20 november 2026](https://spectrum.ieee.org/riemann-ai-proof), written for a computer proof checker, lean. [lean's maintainers](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) and others re-ran the check and accept it. mathematicians are still working to understand it, no journal publication was found, and the [clay institute](https://www.claymath.org/millennium/riemann-hypothesis/) still lists the problem as active. that proof was made with claude, which also drafted this file, so check it elsewhere.
 
 ## afterwards
 
